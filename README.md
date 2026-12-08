@@ -1,3 +1,5 @@
+
+> **Déménagé** : ce site est désormais sur https://comparateur-meteo.fr/evolution-temperatures/ (source dans fef73/lanceur-meteo). Cette page ne fait que rediriger.
 # Historique météo Ville — évolution des températures d'une ville
 
 Application météo mono-fichier (HTML/CSS/JS, sans backend) qui retrace l'évolution des températures d'une ville, jour après jour, sur la période de ton choix, à partir des archives climatiques [Open-Meteo](https://open-meteo.com/) (ERA5, gratuites, sans clé API).
